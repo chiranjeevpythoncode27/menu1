@@ -889,7 +889,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Plain Rice',
       price: 179,
-      image: 'https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&h=300&fit=crop',
+      image: 'https://tse4.mm.bing.net/th/id/OIP.RPHqs0ERTlIZ1T9xp_PGqAHaEU?pid=Api&P=0&h=180',
       category: 'Rice & Raita'
     },            {
       id: 1,
