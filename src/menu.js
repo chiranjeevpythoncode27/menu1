@@ -8,6 +8,12 @@ const MenuPage = () => {
   const [cart, setCart] = useState([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
 
+  // Helper function to format prices (prevents Hindi numeral conversion)
+  const formatPrice = (price) => {
+    // Force regular English numerals and prevent locale-based formatting
+    return price.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  };
+
   // Sample menu data
   const menuItems = [
     {
@@ -631,7 +637,7 @@ const MenuPage = () => {
     },       {
       id: 1,
       name: 'Afgani Paneer Tikka ',
-      price: 399,
+      price: 449,
       image: 'https://tse3.mm.bing.net/th/id/OIP.HRZP-rcXZLq6A9vcb7RdmgHaEK?pid=Api&P=0&h=180',
       category: 'Tandoori'
     },       {
@@ -673,7 +679,7 @@ const MenuPage = () => {
     },       {
       id: 1,
       name: 'Tandoori Chicken FULL',
-      price: 399,
+      price: 499,
       image: 'https://tse2.mm.bing.net/th/id/OIP.21xfGQ9jUczQhBfBTgASHwHaEJ?pid=Api&P=0&h=180',
       category: 'Tandoori'
     },       {
@@ -758,7 +764,7 @@ const MenuPage = () => {
     },       {
       id: 1,
       name: 'Chicken Soup',
-      price: 249,
+      price: 299,
       image: 'https://tse4.mm.bing.net/th/id/OIP.YBPQgHYo0blhl-Y_cs37qQHaE7?pid=Api&P=0&h=180',
       category: 'Soup'
     },       {
@@ -814,7 +820,7 @@ const MenuPage = () => {
     },        {
       id: 1,
       name: 'Banana Shake',
-      price: 9,
+      price: 99,
       image: 'https://tse2.mm.bing.net/th/id/OIP.D50bapx8a6i8pCp3MMRBnQHaHa?pid=Api&P=0&h=180',
       category: 'Drink'
     },        {
@@ -889,7 +895,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Plain Rice',
       price: 179,
-      image: 'https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&h=300&fit=crop',
+      image: 'https://tse4.mm.bing.net/th/id/OIP.RPHqs0ERTlIZ1T9xp_PGqAHaEU?pid=Api&P=0&h=180',
       category: 'Rice & Raita'
     },            {
       id: 1,
@@ -978,42 +984,42 @@ const MenuPage = () => {
     },          {
       id: 1,
       name: 'Ice Cream',
-      price: 249,
+      price: 99,
       image: 'https://tse3.mm.bing.net/th/id/OIP.rbKvKj9y8DJOUkhXl0wLAgHaHa?pid=Api&P=0&h=180',
       category: 'Desert'
     },        
  {
       id: 1,
       name: 'Gulab Jamun',
-      price: 249,
+      price: 129,
       image: 'https://tse2.mm.bing.net/th/id/OIP.XbuQ_OWhAxJM_5CN5TwdpwHaHa?pid=Api&P=0&h=180',
       category: 'Desert'
     },        
  {
       id: 1,
       name: 'Fruit Custard',
-      price: 249,
+      price: 179,
       image: 'https://tse1.mm.bing.net/th/id/OIP.c3HfPhDhKvk8_uVAITtryQHaGB?pid=Api&P=0&h=180',
       category: 'Desert'
     },        
  {
       id: 1,
       name: 'Kheer',
-      price: 249,
+      price: 159,
       image: 'https://tse2.mm.bing.net/th/id/OIP.D8UDngGoVJSNlBJiV1bmrAHaE8?pid=Api&P=0&h=180',
       category: 'Desert'
     },        
  {
       id: 1,
       name: 'Sooji Ka Halwa',
-      price: 249,
+      price: 129,
       image: 'https://tse3.mm.bing.net/th/id/OIP.X6AV0mACH5OOLQ1MWBUY7wHaLJ?pid=Api&P=0&h=180',
       category: 'Desert'
     },        
  {
       id: 1,
       name: 'Gajar KA Halwa',
-      price: 249,
+      price: 179,
       image: 'https://tse3.mm.bing.net/th/id/OIP.7giLk-v50ktVbnjv4mpGYgHaE9?pid=Api&P=0&h=180',
       category: 'Desert'
     },        
@@ -1189,7 +1195,7 @@ const MenuPage = () => {
                 
                 <div className="card-footer">
                   <div className="price-section">
-                    <span className="item-price">₹{item.price}</span>
+                    <span className="item-price">₹{formatPrice(item.price)}</span>
                   </div>
                   
                 </div>
@@ -1255,7 +1261,7 @@ const MenuPage = () => {
                   <div key={item.id} className="cart-item">
                     <div className="cart-item-info">
                       <span className="cart-item-name">{item.name}</span>
-                      <span className="cart-item-price">₹{(item.price * item.quantity).toFixed(2)}</span>
+                      <span className="cart-item-price">₹{formatPrice((item.price * item.quantity).toFixed(2))}</span>
                     </div>
                     <div className="cart-item-controls">
                       <button 
@@ -1286,7 +1292,7 @@ const MenuPage = () => {
             {cart.length > 0 && (
               <div className="cart-footer">
                 <div className="cart-total">
-                  <span>Total: ₹{getTotalPrice()}</span>
+                  <span>Total: ₹{formatPrice(getTotalPrice())}</span>
                 </div>
                 <button className="checkout-btn" onClick={() => window.location.href = '/thanks'}>
                   Proceed to Checkout
