@@ -15,6 +15,7 @@ const MenuPage = () => {
   };
 
   // Sample menu data
+   
   const menuItems = [
     {
       id: 1,
@@ -27,27 +28,27 @@ const MenuPage = () => {
       id: 1,
       name: 'Onion Paratha',
       price: 129,
-      image: 'https://tse4.mm.bing.net/th/id/OIP.MC4Gb1oa1nG_K93I0OmTPAHaE7?pid=Api&P=0&h=180',
+      image: 'https://tse3.mm.bing.net/th/id/OIP.6q92JU3ukrwESSeA3YwclgHaE3?pid=Api&P=0&h=180',
       category: 'Breakfast'
     },
        {
       id: 1,
       name: 'Gobi Paratha',
       price: 129,
-      image: 'https://tse1.mm.bing.net/th/id/OIP.LJkiTxMwsXc7fUFEJ1xwxAHaHa?pid=Api&P=0&h=180',
+      image: 'https://tse3.mm.bing.net/th/id/OIP.PAHiyy79DT4AA1aUKnZUnwHaE6?pid=Api&P=0&h=180',
       category: 'Breakfast'
     },
        {
       id: 1,
       name: 'Paneer Paratha',
       price: 149,
-      image: 'https://tse1.mm.bing.net/th/id/OIP.LJkiTxMwsXc7fUFEJ1xwxAHaHa?pid=Api&P=0&h=180',
+      image: 'https://tse1.mm.bing.net/th/id/OIP.WcHvxEViPx07pchLwy97dgHaE7?pid=Api&P=0&h=180',
       category: 'Breakfast'
     },   {
       id: 1,
       name: 'Mix Paratha',
       price: 149,
-      image: 'https://tse1.mm.bing.net/th/id/OIP.LJkiTxMwsXc7fUFEJ1xwxAHaHa?pid=Api&P=0&h=180',
+      image: 'https://tse3.mm.bing.net/th/id/OIP.nKF1zZsqZVTWcYVOj2lqLwAAAA?pid=Api&P=0&h=180',
       category: 'Breakfast'
     },
        {
@@ -89,7 +90,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Half Fry',
       price: 99,
-      image: 'https://tse1.mm.bing.net/th/id/OIP.U79veYtgXPsYW4Gzut1FZgHaFj?pid=Api&P=0&h=180',
+      image: 'https://tse1.mm.bing.net/th/id/OIP.ZKG9r0ef1yOf2Bv73QotKgHaEK?pid=Api&P=0&h=180',
       category: 'Breakfast'
     },
        {
@@ -138,7 +139,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Lemon Tea',
       price: 79,
-      image: 'https://tse2.mm.bing.net/th/id/OIP.2IZkDioxbizUu-xwVq-z1QHaFG?pid=Api&P=0&h=180',
+      image: 'https://tse2.mm.bing.net/th/id/OIP.mL54jLVieCVKGzGvx0aG2wHaHa?pid=Api&P=0&h=180',
       category: 'Breakfast'
     },
        {
@@ -231,7 +232,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Masala Papad',
       price: 79,
-      image: 'https://tse1.mm.bing.net/th/id/OIP.ZTuGAjmuzjJx6lo9kmW2vQHaG9?pid=Api&P=0&h=180',
+      image: 'https://tse3.mm.bing.net/th/id/OIP.Lvya7Jvas9e44FzLMvQMwQHaE8?pid=Api&P=0&h=180',
       category: 'Chinese'
     },
        
@@ -247,7 +248,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Spicy Cripsy Corn',
       price: 299,
-      image: 'https://tse2.mm.bing.net/th/id/OIP.c6PuffBxj3hLCTyfCDaDrQHaFj?pid=Api&P=0&h=180',
+      image: 'https://tse1.mm.bing.net/th/id/OIP.81dunQmjxj1N2r1Hs3wr_AHaDv?pid=Api&P=0&h=180',
       category: 'Chinese'
     },
        
@@ -846,7 +847,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Tawa Roti',
       price: 29,
-      image: 'https://tse3.mm.bing.net/th/id/OIP.HHPRhS2VIYLx2FUG4oIznAHaHa?pid=Api&P=0&h=180',
+      image: 'https://tse4.mm.bing.net/th/id/OIP.ruD8GXc4gcXRPg8CvuZmwwHaF-?pid=Api&P=0&h=180',
       category: 'Roti'
     },   
              {
@@ -973,7 +974,7 @@ const MenuPage = () => {
       id: 1,
       name: 'Aloo Raita',
       price: 129,
-      image: 'https://tse4.mm.bing.net/th/id/OIP.648uQvdUVCg5lg6zJSJmZgHaGU?pid=Api&P=0&h=180',
+      image: 'https://tse3.mm.bing.net/th/id/OIP.yfBmw2ij4fjb-vnYo_cbRwHaF-?pid=Api&P=0&h=180',
       category: 'Rice & Raita'
     },          {
       id: 1,
